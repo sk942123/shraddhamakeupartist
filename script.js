@@ -47,7 +47,7 @@ bookingForm?.addEventListener('submit', (event) => {
   const values = Object.fromEntries(formData.entries());
 
   // Replace this sample number with Shraddha's WhatsApp number, including country code.
-  const whatsappNumber = '910000000000';
+  const whatsappNumber = '919930096422';
   const message = [
     'Hello Shraddha, I would like to enquire about makeup services.',
     '',
